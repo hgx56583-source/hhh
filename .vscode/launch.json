@@ -1,0 +1,77 @@
+{
+  // 使用 IntelliSense 了解相关属性。 
+  // 悬停以查看现有属性的描述。
+  // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "read",
+      "request": "launch",
+      "mainClass": "read",
+      "projectName": "java_564bf5ac"
+    },
+    {
+      "type": "java",
+      "name": "li",
+      "request": "launch",
+      "mainClass": "li",
+      "projectName": "java_564bf5ac"
+    },
+    {
+      "type": "java",
+      "name": "chengfa",
+      "request": "launch",
+      "mainClass": "chengfa",
+      "projectName": "java_564bf5ac"
+    },
+    {
+      "type": "java",
+      "name": "sum",
+      "request": "launch",
+      "mainClass": "sum",
+      "projectName": "java_564bf5ac"
+    },
+    {
+      "type": "java",
+      "name": "money",
+      "request": "launch",
+      "mainClass": "money",
+      "projectName": "java_564bf5ac"
+    },
+    {
+      "type": "java",
+      "name": "wh",
+      "request": "launch",
+      "mainClass": "wh",
+      "projectName": "java_564bf5ac"
+    },
+    {
+      "type": "java",
+      "name": "f",
+      "request": "launch",
+      "mainClass": "f",
+      "projectName": "java_564bf5ac"
+    },
+    {
+      "type": "java",
+      "name": "match",
+      "request": "launch",
+      "mainClass": "match",
+      "projectName": "java_564bf5ac"
+    },
+    {
+      "type": "java",
+      "name": "num",
+      "request": "launch",
+      "mainClass": "num",
+      "projectName": "java_564bf5ac"
+    },
+    {
+      "type": "java",
+      "name": "Current File",
+      "request": "launch",
+      "mainClass": "${file}"
+    }
+  ]
+}
